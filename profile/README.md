@@ -2,7 +2,7 @@
 
 **Building the Trust Layer for Human-AI Symbiosis.**
 
-Our motto: **"Proof, not vibes."**
+Our motto: **"Proof x Presence."**
 
 We are a California Benefit Corporation translating first principles from physics into a new standard for trustworthy AI. We build tools that empower the core human experiences of Work, Life, and Play.
 
